@@ -125,7 +125,7 @@ strong {
 }
 
 .introducao-content {
-  padding-left: 0;
+  padding-left: 110px;
 }
 
 .introducao-title {
@@ -838,6 +838,10 @@ strong {
     min-height: 240px;
   }
 
+  .introducao-content {
+    padding-left: 0;
+  }
+
   .introducao-title {
     font-size: 2.875rem;
     line-height: 1.05;
@@ -1052,6 +1056,7 @@ strong {
 
   .footer {
     padding: 24px 0 20px;
+    font-size: 16px;
   }
 
   .footer-top {
@@ -1072,5 +1077,10 @@ strong {
 
   .footer-copy {
     margin-top: 12px;
+    font-size: 0.625rem;
+  }
+
+  .footer-logo-1 {
+    font-weight: 700;
   }
 }
