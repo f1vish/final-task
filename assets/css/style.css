@@ -573,23 +573,27 @@ strong {
 .sobre {
   background: linear-gradient(
     to bottom,
-    transparent 56px,
-    var(--clr-bg-forest) 56px
+    transparent 110px,
+    var(--clr-bg-forest) 110px
   );
   font-family: "Poppins", sans-serif;
   color: var(--clr-white);
+  overflow-x: clip;
 }
 
 .sobre-container {
+  max-width: 1020px;
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  gap: 40px;
+  gap: 48px;
 }
 
 .sobre-content {
-  max-width: 400px;
-  padding: 116px 0 72px;
+  flex: 1 1 360px;
+  max-width: 420px;
+  min-width: 0;
+  padding: 170px 0 80px;
 }
 
 .sobre-title {
@@ -616,14 +620,16 @@ strong {
 }
 
 .sobre-photo-box {
-  flex-shrink: 0;
-  width: 350px;
+  flex: 0 1 487px;
+  min-width: 0;
 }
 
 .sobre-photo {
   display: block;
   width: 100%;
+  max-width: 487px;
   height: auto;
+  aspect-ratio: 487 / 730;
   object-fit: cover;
 }
 
